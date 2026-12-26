@@ -1,61 +1,31 @@
-# Sitio personal · DASANMOS
+# Sitio personal de David Santiago Mosquera (DASANMOS)
 
-Sitio estático (HTML + CSS + JS, sin dependencias) para GitHub Pages.
+HTML, CSS y JavaScript sin dependencias, para GitHub Pages: https://dasanmos.github.io
 
-## Estructura
+## Qué hay en cada archivo
 
-```
-dasanmos.github.io/
-├── index.html
-├── recursos.html
-├── proyectos/
-│   ├── serena.html
-│   ├── horario-inem.html
-│   ├── sonocolemp.html
-│   ├── banco-escolar.html
-│   ├── bienestar-estudiantil.html
-│   ├── preicfes-2026.html
-│   └── citaciones-icfes.html
-├── css/styles.css
-├── js/
-│   ├── main.js
-│   ├── recursos.js
-│   └── recursos-data.js
-├── images/
-│   ├── favicon.svg
-│   └── santi.jpg
-└── README.md
-```
+- `index.html`: portada, Serena, proyectos, sobre mí, trayectoria y contacto.
+- `recursos.html`: clases de un minuto y guías para descargar.
+- `proyectos/`: una página por proyecto.
+- `404.html`: aparece cuando un enlace no existe.
+- `css/styles.css`: los colores están al inicio, en `:root`.
+- `js/main.js`: menú, teorema de Tales y formulario.
+- `js/lecciones.js`: recta, interés compuesto y binario.
+- `js/recursos-data.js`: lista de guías descargables.
+- `images/` y `fonts/`: todo se sirve desde aquí; no depende de otros repositorios.
 
-## Publicar
+## Agregar una guía
 
-1. Sube **el contenido** de esta carpeta (no la carpeta contenedora) a la rama `main` de `dasanmos/dasanmos.github.io`.
-2. Settings → Pages → Source: `Deploy from a branch` → `main` / `(root)`.
-3. Espera 1 o 2 minutos y abre https://dasanmos.github.io
+Sube el PDF a una carpeta `recursos/` y copia el ejemplo que está en `js/recursos-data.js`. La lista aparece sola en `recursos.html`.
 
-## Activar el formulario de contacto (una sola vez)
+## Actualizar las capturas
 
-El formulario envía el mensaje al correo con el servicio FormSubmit.
+Reemplaza el archivo en `images/` con el mismo nombre y las mismas proporciones.
 
-1. Abre el sitio publicado y envía un mensaje de prueba.
-2. FormSubmit te manda un correo de **activación** a dasanmos@gmail.com. Revisa también Spam.
-3. Pulsa el botón de confirmación del correo.
-4. Desde ese momento, cada mensaje llega a tu correo.
+## Formulario
 
-WhatsApp: al enviar, se abre `wa.me/@david.mosqueram` con el texto listo. La persona debe pulsar enviar en WhatsApp. El mensaje también se copia al portapapeles por si WhatsApp no trae el texto.
+Los mensajes llegan a dasanmos@gmail.com con FormSubmit. La primera vez, FormSubmit envía un correo de activación que hay que confirmar (revisa Spam).
 
-## Agregar recursos de clase
+## Créditos
 
-Edita `js/recursos-data.js` y añade un bloque por recurso (hay un ejemplo dentro del archivo). Sube los PDF a una carpeta `recursos/` o usa enlaces completos.
-
-## Cambiar contenido
-
-- Textos, datos y enlaces: `index.html` y los archivos de `proyectos/`.
-- Colores: variables al inicio de `css/styles.css` (`--green`, `--gold`, `--cream`, `--coral`, `--sky`, `--violet`).
-- Foto: reemplaza `images/santi.jpg` por otra del mismo nombre.
-
-## Créditos de iconos
-
-- Logos de marca (PHP, MySQL, Instagram, WhatsApp, etc.): [Simple Icons](https://simpleicons.org), licencia CC0.
-- Iconos de línea: [Lucide](https://lucide.dev), licencia ISC.
-- Los iconos están dentro del HTML (SVG en línea): no dependen de ningún servicio externo.
+Tipografía Archivo, de Omnibus-Type, con licencia SIL Open Font (`fonts/LICENSE-Archivo.txt`).
