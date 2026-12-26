@@ -3,6 +3,49 @@
   var $ = function (id) { return document.getElementById(id); };
   var num = function (n) { return String(n).replace('.', ',').replace('-', '−'); };
 
+  // Reto: una pregunta a la vez y puntaje al final
+  var caja0 = document.querySelector('.reto');
+  if (caja0) {
+    var ps = [].slice.call(caja0.children), n0 = 0, bien = 0, sigue = $('reto-sigue'), avance = $('reto-avance');
+    var ver = function () {
+      ps.forEach(function (p, i) { p.hidden = i !== n0; });
+      avance.textContent = 'Pregunta ' + (n0 + 1) + ' de ' + ps.length + '.';
+      sigue.hidden = true;
+    };
+    var reiniciar = function () {
+      n0 = 0; bien = 0;
+      ps.forEach(function (p) { p.querySelector('.porque').hidden = true; p.querySelectorAll('button').forEach(function (b) { b.disabled = false; b.className = ''; }); });
+      ver();
+    };
+    ps.forEach(function (p) {
+      var bs = [].slice.call(p.querySelectorAll('button'));
+      bs.forEach(function (b, i) {
+        b.addEventListener('click', function () {
+          var ok = +p.dataset.ok;
+          bs.forEach(function (x) { x.disabled = true; });
+          bs[ok].className = 'bien';
+          if (i === ok) bien++; else b.className = 'mal';
+          var pq = p.querySelector('.porque');
+          pq.hidden = false;
+          avance.textContent = i === ok ? 'Correcto.' : 'No es esa. La respuesta es ' + bs[ok].textContent + '.';
+          sigue.textContent = n0 < ps.length - 1 ? 'Siguiente pregunta' : 'Ver mi resultado';
+          sigue.hidden = false; sigue.focus({ preventScroll: true });
+        });
+      });
+    });
+    sigue.addEventListener('click', function () {
+      if (n0 >= ps.length) return reiniciar();
+      n0++;
+      if (n0 < ps.length) return ver();
+      ps.forEach(function (p) { p.hidden = true; });
+      avance.textContent = 'Acertaste ' + bien + ' de ' + ps.length + '. ' + (bien === ps.length ? 'Todas bien.' : 'Las clases de arriba explican cada una.');
+      sigue.textContent = 'Intentar de nuevo';
+    });
+    caja0.classList.add('uno'); ver();
+  }
+
+  if (!$('m')) return;
+
   // Recta y = mx + b
   var m = $('m'), b = $('b');
   function recta() {

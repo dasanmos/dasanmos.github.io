@@ -13,41 +13,51 @@
 <meta property="og:description" content="La plataforma de pódcasts de la I.E. Empresarial.">
 <meta property="og:image" content="https://dasanmos.github.io/images/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#12305f">
+<meta name="theme-color" content="#0b3f31">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/styles.css?v=3">
+<style>:root{--verde:#0b3f31;--medio:#14624c;--dorado:#c9a24b;--crema:#f8f3e4}</style>
+<script src="../js/tema.js?v=3"></script>
 </head>
-<body>
+<body data-raiz="../">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra oscuro">
   <div class="wrap">
-    <a class="marca" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#1c5fc9"/><path d="M2 16 9 3.9 30 16Z" fill="#a9e6da"/></svg>DASANMOS</a>
-    <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <a class="marca" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--dorado,#c9a24b)"/><path d="M2 16 9 3.9 30 16Z" fill="var(--crema,#f8f3e4)"/></svg>DASANMOS</a>
+    <div class="derecha">
     <nav id="menu" aria-label="Principal">
       <a href="../index.html#proyectos" aria-current="page">Proyectos</a>
       <a href="../recursos.html">Clases</a>
       <a href="../index.html#sobre-mi">Sobre mí</a>
+      <a href="../hoja-de-vida.html">Hoja de vida</a>
       <a href="../index.html#contacto">Contacto</a>
     </nav>
+    <button class="icono" type="button" data-buscar aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+    <button class="icono" type="button" data-tema aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+    <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    </div>
   </div>
 </header>
 <main id="contenido">
-<section class="cab blanca oscuro" style="background:#0b2247">
+<section class="cab f-hondo blanca oscuro">
   <div class="wrap">
-    <div><a class="volver" href="../index.html#proyectos">Todos los proyectos</a><h1>SonoColemp</h1><p class="intro">La plataforma de pódcasts de la I.E. Empresarial.</p><div class="botones"><a class="btn claro" href="https://sonocolemp.infinityfreeapp.com/" target="_blank" rel="noopener">Abrir la demo</a></div></div>
-    <div class="arte"><img src="../images/sonocolemp.webp" width="1265" height="800" alt="Inicio de SonoColemp"></div>
+    <div><a class="volver" href="../index.html#proyectos">Todos los proyectos</a><h1>SonoColemp</h1><p class="intro">La plataforma de pódcasts de la I.E. Empresarial.</p><div class="botones"><a class="btn claro" href="https://sonocolemp.infinityfreeapp.com/" target="_blank" rel="noopener">Abrir la demo</a><button class="btn linea" type="button" data-compartir>Compartir</button></div></div>
+    <div class="arte"><img src="../images/sonocolemp.webp" alt="Inicio de SonoColemp" width="1265" height="800" ></div>
   </div>
 </section>
-<div class="banda"><div class="wrap texto"><section class="bloque"><h2>Quiénes la hicimos</h2><div><p>La desarrollé con Karen Palacio, Jose Ribon e Isabela Díaz.</p></div></section><section class="bloque"><h2>Lo que significó para mí</h2><div><p>Fue mi primer proyecto realmente colaborativo: cuatro personas, cada una con su parte del producto.</p></div></section><section class="bloque"><h2>Con qué la hicimos</h2><div><p>PHP, MySQL y Python.</p></div></section></div></div>
+<div class="banda"><div class="wrap texto"><section class="bloque"><h2>Quiénes la hicimos</h2><div><p>La desarrollé con Karen Palacio, Jose Ribon e Isabela Díaz.</p></div></section>
+<section class="bloque"><h2>Lo que significó para mí</h2><div><p>Fue mi primer proyecto realmente colaborativo: cuatro personas, cada una con su parte del producto.</p></div></section>
+<section class="bloque"><h2>Hecho con</h2><div><p>PHP, MySQL y Python.</p></div></section></div></div>
 <a class="sigue" href="banco-escolar.html"><div class="wrap">Siguiente proyecto<b>Banco Escolar</b></div></a>
 </main>
 <footer class="final">
   <div class="wrap">
     <p>Educar es transformar vidas, y hay que vivir auténticamente.</p>
-    <p>© <span class="anio">2026</span> David Santiago Mosquera, Medellín</p>
+    <p>© <span class="anio">2026</span> David Santiago Mosquera, Medellín. <a href="../admin/" rel="nofollow">Administrar</a></p>
   </div>
 </footer>
-<script src="../js/main.js"></script>
+<dialog id="buscador" aria-label="Buscar en el sitio"><form method="dialog"><label for="q">Buscar</label><button class="cerrar">Cerrar</button></form><input type="search" id="q" autocomplete="off" placeholder="Un proyecto, una clase, una tecnología"><ul id="hallazgos" aria-live="polite"></ul></dialog>
+<script src="../js/main.js?v=3"></script>
 </body>
 </html>

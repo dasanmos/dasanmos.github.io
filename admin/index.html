@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; form-action 'none'; base-uri 'self'">
+<title>Panel de DASANMOS</title>
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="entrada" class="entrada" hidden>
+  <div class="caja">
+    <h1>Panel de DASANMOS</h1>
+    <p>Edita tu web y publícala desde aquí. Para guardar cambios necesitas una clave de GitHub que solo tú tienes.</p>
+    <form id="f-entrar">
+      <label for="clave">Clave de GitHub</label>
+      <input type="password" id="clave" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      <label class="linea"><input type="checkbox" id="recordar"> Recordarla en este equipo</label>
+      <p class="ayuda">Márcalo solo en tu propio computador o celular.</p>
+      <p class="error" id="e-entrar" role="alert"></p>
+      <button class="b principal">Entrar</button>
+      <button class="b" type="button" id="probar">Ver el panel sin publicar</button>
+    </form>
+    <details><summary>Cómo crear la clave</summary>
+      <ol>
+        <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">la página de claves de GitHub</a>.</li>
+        <li>Ponle un nombre, por ejemplo «Panel web», y elige cuándo vence.</li>
+        <li>En <b>Repository access</b> elige <b>Only select repositories</b> y marca <b>dasanmos.github.io</b>.</li>
+        <li>En <b>Permissions</b>, agrega <b>Contents</b> con <b>Read and write</b>.</li>
+        <li>Pulsa <b>Generate token</b>, copia la clave y pégala arriba.</li>
+      </ol>
+      <p>La clave va directo de tu navegador a GitHub. No se la envíes a nadie; si se filtra, bórrala en esa misma página.</p>
+    </details>
+  </div>
+</div>
+<div id="panel" hidden>
+  <header>
+    <b class="marca">Panel</b>
+    <p id="estado" role="status"></p>
+    <div class="acc">
+      <button class="b" id="deshacer" disabled>Deshacer</button>
+      <button class="b" id="historial">Versiones</button>
+      <a class="b" href="../" target="_blank" rel="noopener">Ver la web</a>
+      <button class="b principal" id="publicar">Publicar</button>
+      <button class="b" id="salir">Salir</button>
+    </div>
+  </header>
+  <div class="tres">
+    <nav id="secciones" aria-label="Secciones"></nav>
+    <main id="editor" tabindex="-1"></main>
+    <aside id="lado">
+      <div class="herr">
+        <label for="pag">Vista previa</label><select id="pag"></select>
+        <button class="b" id="ancho" aria-pressed="false">Celular</button>
+      </div>
+      <iframe id="vista" title="Vista previa de la web" sandbox="allow-scripts"></iframe>
+    </aside>
+  </div>
+  <div class="cambio"><button class="b principal" id="alternar">Ver vista previa</button></div>
+</div>
+<dialog id="dlg"><div id="dlg-c"></div></dialog>
+<script src="../js/render.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

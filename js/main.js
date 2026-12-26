@@ -71,7 +71,7 @@
   // Formulario: llega por correo con FormSubmit; WhatsApp queda como opción
   var form = document.getElementById('form');
   if (form) {
-    var correo = 'dasanmos@gmail.com', wa = 'https://wa.me/david.mosqueram';
+    var correo = form.dataset.correo, wa = form.dataset.wa;
     var estado = document.getElementById('estado'), boton = form.querySelector('button');
     var decir = function (texto, enlace, href) {
       estado.textContent = texto;
@@ -110,4 +110,67 @@
       }).finally(function () { boton.disabled = false; });
     });
   }
+
+  // Modo claro u oscuro
+  var bt = document.querySelector('[data-tema]:not(html)'), raizDoc = document.documentElement;
+  if (bt) bt.addEventListener('click', function () {
+    var n = raizDoc.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
+    raizDoc.dataset.tema = n;
+    try { localStorage.setItem('tema', n); } catch (e) {}
+  });
+
+  // Filtro de proyectos
+  var filtros = document.querySelectorAll('.filtros button'), mos = document.querySelector('.mosaico');
+  filtros.forEach(function (b) {
+    b.addEventListener('click', function () {
+      filtros.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      mos.classList.toggle('filtrado', !!b.dataset.f);
+      mos.querySelectorAll('.pieza').forEach(function (p) { p.hidden = !!b.dataset.f && p.dataset.tec.split('|').indexOf(b.dataset.f) < 0; });
+    });
+  });
+
+  // Buscador
+  var dlg = document.getElementById('buscador'), abre = document.querySelector('[data-buscar]');
+  if (dlg && abre && dlg.showModal) {
+    var q = document.getElementById('q'), ul = document.getElementById('hallazgos'), datos = null, base = document.body.dataset.raiz || '';
+    var plano = function (s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    var aviso = function (t) { var li = document.createElement('li'); li.className = 'nada'; li.textContent = t; ul.replaceChildren(li); };
+    var pinta = function () {
+      if (!datos) return;
+      var w = plano(q.value).split(/\s+/).filter(Boolean);
+      var r = datos.map(function (d) {
+        var t = plano(d.t), todo = plano([d.t, d.d, d.k, d.x].join(' '));
+        return { d: d, p: w.every(function (x) { return todo.indexOf(x) >= 0; }) ? 1 + w.filter(function (x) { return t.indexOf(x) >= 0; }).length : 0 };
+      }).filter(function (x) { return x.p; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 12);
+      if (!r.length) return aviso('Nada coincide con «' + q.value.trim() + '». Prueba con otra palabra.');
+      ul.replaceChildren.apply(ul, r.map(function (x) {
+        var li = document.createElement('li'), a = document.createElement('a'), b = document.createElement('b'), s = document.createElement('span');
+        a.href = base + x.d.u; b.textContent = x.d.t; s.textContent = x.d.k + '. ' + x.d.d; a.append(b, s); li.append(a);
+        a.addEventListener('click', function () { dlg.close(); });
+        return li;
+      }));
+    };
+    var abrirB = function () {
+      dlg.showModal(); q.focus(); q.select();
+      if (!datos) fetch(base + 'datos/buscar.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { datos = j; pinta(); }).catch(function () { aviso('No se pudo cargar el buscador. Revisa tu conexión e inténtalo de nuevo.'); });
+    };
+    abre.addEventListener('click', abrirB);
+    q.addEventListener('input', pinta);
+    q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); dlg.close(); } else if (e.key === 'Enter') { var a = ul.querySelector('a'); if (a) a.click(); } });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))) { e.preventDefault(); if (!dlg.open) abrirB(); }
+    });
+  }
+
+  // Compartir y guardar como PDF
+  document.querySelectorAll('[data-compartir]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var u = location.href.split('#')[0];
+      if (navigator.share) { navigator.share({ title: document.title, url: u }).catch(function () {}); return; }
+      Promise.resolve().then(function () { return navigator.clipboard.writeText(u); }).then(function () { b.textContent = 'Enlace copiado'; }, function () { b.textContent = 'Copia el enlace de la barra'; })
+        .then(function () { setTimeout(function () { b.textContent = 'Compartir'; }, 2500); });
+    });
+  });
+  document.querySelectorAll('[data-imprimir]').forEach(function (b) { b.addEventListener('click', function () { print(); }); });
 })();

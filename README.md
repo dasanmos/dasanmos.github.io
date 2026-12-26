@@ -1,30 +1,28 @@
 # Sitio personal de David Santiago Mosquera (DASANMOS)
 
-HTML, CSS y JavaScript sin dependencias, para GitHub Pages: https://dasanmos.github.io
+https://dasanmos.github.io, publicado con GitHub Pages. Sin dependencias.
 
-## Qué hay en cada archivo
+## Editar el contenido
 
-- `index.html`: portada, Serena, proyectos, sobre mí, trayectoria y contacto.
-- `recursos.html`: clases de un minuto y guías para descargar.
-- `proyectos/`: una página por proyecto.
-- `404.html`: aparece cuando un enlace no existe.
-- `css/styles.css`: los colores están al inicio, en `:root`.
-- `js/main.js`: menú, teorema de Tales y formulario.
-- `js/lecciones.js`: recta, interés compuesto y binario.
-- `js/recursos-data.js`: lista de guías descargables.
-- `images/` y `fonts/`: todo se sirve desde aquí; no depende de otros repositorios.
+Entra a https://dasanmos.github.io/admin/ con una clave de GitHub (fine-grained token) limitada a este repositorio, con el permiso **Contents: Read and write**. El panel guarda `datos/contenido.json` y vuelve a generar las páginas en un solo commit.
 
-## Agregar una guía
+La clave nunca se guarda en el repositorio. Si se filtra, bórrala en GitHub: Settings, Developer settings, Personal access tokens.
 
-Sube el PDF a una carpeta `recursos/` y copia el ejemplo que está en `js/recursos-data.js`. La lista aparece sola en `recursos.html`.
+## Cómo está hecho
 
-## Actualizar las capturas
+- `datos/contenido.json`: todo el contenido.
+- `js/render.js`: convierte ese contenido en páginas HTML.
+- `admin/`: el panel.
+- `css/styles.css`, `js/main.js`, `js/lecciones.js`: diseño, funciones generales y clases.
+- `herramientas/generar.js`: genera las páginas sin el panel, con `node herramientas/generar.js`.
 
-Reemplaza el archivo en `images/` con el mismo nombre y las mismas proporciones.
+**No edites a mano** `index.html`, `recursos.html`, `hoja-de-vida.html`, `notas*`, `proyectos/`, `404.html`, `sitemap.xml` ni `datos/buscar.json`: se reemplazan al publicar. Cambia el contenido en el panel o el diseño en `js/render.js` y `css/`.
+
+Si cambias CSS o JavaScript, sube el número de `VER` en `js/render.js` y genera de nuevo.
 
 ## Formulario
 
-Los mensajes llegan a dasanmos@gmail.com con FormSubmit. La primera vez, FormSubmit envía un correo de activación que hay que confirmar (revisa Spam).
+Los mensajes llegan por FormSubmit. La primera vez envía un correo de activación que hay que confirmar.
 
 ## Créditos
 

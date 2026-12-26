@@ -1,0 +1,521 @@
+{
+  "sitio": {
+    "nombre": "David Santiago Mosquera",
+    "marca": "DASANMOS",
+    "ciudad": "Medellín",
+    "descripcion": "Soy David Santiago Mosquera, futuro docente y desarrollador full stack de Medellín. Construyo tecnología para la educación pública.",
+    "lema": "Educar es transformar vidas, y hay que vivir auténticamente.",
+    "correo": "dasanmos@gmail.com",
+    "whatsapp": "@david.mosqueram",
+    "instagram": "david.mosqueram",
+    "github": "dasanmos"
+  },
+  "colores": {
+    "verde": "#0b3f31",
+    "medio": "#14624c",
+    "dorado": "#c9a24b",
+    "crema": "#f8f3e4"
+  },
+  "aviso": {
+    "activo": false,
+    "texto": "Serena busca colegios piloto",
+    "enlace": "proyectos/serena.html"
+  },
+  "portada": {
+    "titulo": "Educar y programar para transformar vidas",
+    "texto": "Soy David Santiago Mosquera, futuro docente y desarrollador full stack de Medellín. Construyo tecnología para la educación pública.",
+    "foto": {
+      "src": "images/santi-recorte.webp",
+      "alt": "",
+      "w": 700,
+      "h": 700
+    },
+    "transparente": true
+  },
+  "textos": {
+    "proyectos": "Seis proyectos más, pensados para el colegio",
+    "proyectosIntro": "Casi todos nacieron de algo que hacía falta en el colegio.",
+    "clases": "Una idea por clase, con algo para mover y una pregunta al final. Son de las cuatro materias que mejor enseño."
+  },
+  "proyectos": [
+    {
+      "slug": "serena",
+      "nombre": "Serena",
+      "visible": true,
+      "destacado": true,
+      "ancho": false,
+      "color": "crema",
+      "dibujo": "",
+      "resumen": "La plataforma en la que más he trabajado. Los estudiantes cuentan cómo están, psicología y orientación se enteran a tiempo, y el colegio lleva notas, asistencia y matrícula en el mismo lugar.",
+      "descripcion": "Bienestar emocional y gestión académica en una sola plataforma, desde grado sexto.",
+      "extra": "Tiene 11 roles, cada uno con su panel, y 110 tablas en la base de datos. Está en etapa final y busca colegios piloto.",
+      "tecnologias": [
+        "PHP",
+        "MySQL",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "demo": "https://serena.infinityfreeapp.com",
+      "codigo": "",
+      "pie": "Pantallas reales del colegio de demostración, con datos inventados.",
+      "imagenes": [
+        {
+          "src": "images/serena-portada.webp",
+          "alt": "Portada de Serena con el registro «¿Cómo te sientes hoy?»",
+          "w": 1374,
+          "h": 868
+        },
+        {
+          "src": "images/serena-estudiante.webp",
+          "alt": "Inicio del estudiante en Serena, con accesos a diario, emociones y tareas",
+          "w": 1182,
+          "h": 739
+        },
+        {
+          "src": "images/serena-orientacion.webp",
+          "alt": "Agenda de citas de orientación en Serena",
+          "w": 1200,
+          "h": 750
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "Qué problema resuelve",
+          "texto": "Las apps de bienestar miden emociones, hábitos o diario por separado, y las plataformas académicas solo gestionan notas y matrículas. Serena une las dos cosas y conecta al estudiante con psicología y orientación a tiempo.\n\nEstá en etapa final y busca colegios piloto."
+        },
+        {
+          "titulo": "Mi papel",
+          "texto": "Soy desarrollador full stack, Product Owner y analista de requerimientos. Somos un equipo de dos: Ana Sofía Ángel Moncada es gestora de proyectos y diseñadora UI/UX.\n\nLa construimos sin frameworks. Cada colegio queda aislado de los demás."
+        },
+        {
+          "titulo": "Su tamaño",
+          "texto": "- 11 roles, cada uno con su panel\n- 110 tablas en la base de datos\n- 69 informes en PDF y CSV\n- 125 capturas en el manual de ayuda\n- 4 métodos de verificación en 2 pasos"
+        },
+        {
+          "titulo": "Bienestar emocional",
+          "texto": "- Emociones varias veces al día, con color y nota\n- Sueño, hábitos y metas, con rachas e insignias\n- Diario personal protegido con PIN\n- Alertas tempranas tras varios días de ánimo bajo\n- Chat y citas con psicología u orientación\n- Encuestas, respiración guiada y líneas de ayuda"
+        },
+        {
+          "titulo": "Gestión académica",
+          "texto": "- Inscripción web, matrícula y renovación\n- Notas, planilla de seguimiento y boletín\n- Asistencia con alerta de ausentismo\n- Horarios con detección de cruces\n- Hoja de vida, convivencia (Ley 1620) y cuentas de familia\n- Certificados con código QR verificable, SIMAT y SIMPADE"
+        },
+        {
+          "titulo": "Quién ve qué",
+          "texto": "Los roles son estudiante, acudiente, docente, psicólogo, orientador, coordinador, rector, secretaría académica, administrador, Secretaría de Educación y superadministrador.\n\n- El diario es solo del estudiante. Sus emociones solo las ven psicología y orientación, y el orientador únicamente las de sus grupos.\n- Coordinación, rectoría y Secretaría de Educación ven el bienestar solo en cifras agregadas.\n- Cada consulta a una hoja de vida queda registrada."
+        },
+        {
+          "titulo": "Seguridad",
+          "texto": "- Consentimiento de tratamiento de datos (Ley 1581 de 2012)\n- Verificación en 2 pasos por app autenticadora, correo, WhatsApp o rostro\n- Sentencias preparadas con PDO, tokens CSRF y permisos por rol y por estudiante\n- Límite de intentos en el inicio de sesión, el PIN y la verificación\n- Enlaces de recuperación cifrados y de un solo uso\n- Sesiones activas visibles y bitácora de auditoría"
+        },
+        {
+          "titulo": "Uso diario",
+          "texto": "- Asistente «Pregúntale a Serena» y análisis con IA opcional; los datos se anonimizan antes de enviarse\n- Modo demostración: una cuenta recorre los 11 roles en un colegio ficticio que se restablece en un clic\n- Ayuda por rol con buscador y manual descargable\n- Modo oscuro, dictado por voz, alto contraste y menos movimiento para quien lo pida"
+        },
+        {
+          "titulo": "Lo que aprendí construyéndola",
+          "texto": "| Reto | Cómo lo resolví |\n| El hosting gratuito no deja usar `public/` como raíz | Un `index.php` que redirige y un `.htaccess` que protege `src/`, `sql/` y los `.env` |\n| El puerto SMTP está bloqueado | Correos por la API HTTPS de Brevo |\n| Hay datos de menores de edad (Ley 1581) | Permisos por rol y por estudiante, registro de cada consulta y solo cifras agregadas para directivos |\n| Una docente que también es madre | Una sola cuenta con varios roles: elige con cuál entrar |\n| El mismo documento en dos colegios | Al iniciar sesión, Serena pregunta a qué institución entrar |\n| Verificación en 2 pasos sin librerías | TOTP propio según las RFC 6238 y 4226, con secretos cifrados con AES-256-GCM |\n| Mantener el manual al día | Un script con Playwright toma solo las 125 capturas de la ayuda |"
+        }
+      ]
+    },
+    {
+      "slug": "horario-inem",
+      "nombre": "Horario INEM XI-10",
+      "visible": true,
+      "destacado": false,
+      "ancho": true,
+      "color": "salvia",
+      "dibujo": "horario",
+      "resumen": "La aplicación de mi curso: horario, asistencia, compromisos, encuestas anónimas, calculadora de notas y notificaciones.",
+      "descripcion": "Una aplicación instalable que administro para mi curso.",
+      "extra": "",
+      "tecnologias": [
+        "Firebase",
+        "JavaScript",
+        "PWA",
+        "Cloud Functions"
+      ],
+      "demo": "",
+      "codigo": "",
+      "pie": "",
+      "imagenes": [],
+      "secciones": [
+        {
+          "titulo": "Por qué importa",
+          "texto": "Fue mi primera plataforma con usuarios reales."
+        },
+        {
+          "titulo": "Qué incluye",
+          "texto": "- Horario del curso\n- Asistencia\n- Compromisos\n- Cartelera con encuestas anónimas\n- Calculadora de notas\n- Temporizador Pomodoro\n- Notificaciones push"
+        },
+        {
+          "titulo": "Quién la usa",
+          "texto": "Tiene cuatro roles: administrador, profesor, monitor y estudiante."
+        }
+      ]
+    },
+    {
+      "slug": "citaciones-icfes",
+      "nombre": "Citaciones ICFES",
+      "visible": true,
+      "destacado": false,
+      "ancho": false,
+      "color": "verde",
+      "dibujo": "citaciones",
+      "resumen": "Un script descargó las citaciones de 138 estudiantes. Cada cuadro es una que nadie bajó a mano.",
+      "descripcion": "138 citaciones descargadas sin bajar una sola a mano.",
+      "extra": "",
+      "tecnologias": [
+        "Python",
+        "Playwright"
+      ],
+      "demo": "",
+      "codigo": "",
+      "pie": "",
+      "imagenes": [],
+      "secciones": [
+        {
+          "titulo": "Qué hace",
+          "texto": "El script recorre el sitio como lo haría una persona, resuelve sus formularios JSF/PrimeFaces y guarda la citación de cada estudiante."
+        },
+        {
+          "titulo": "Lo que aprendí",
+          "texto": "- Automatizar navegadores con Playwright\n- Resolver formularios JSF/PrimeFaces"
+        }
+      ]
+    },
+    {
+      "slug": "preicfes-2026",
+      "nombre": "PreIcfes 2026",
+      "visible": true,
+      "destacado": false,
+      "ancho": false,
+      "color": "oroclaro",
+      "dibujo": "respuestas",
+      "resumen": "Simulacros con hoja de respuestas, bloqueo de sesión y ponderación por área, al estilo de Saber 11.",
+      "descripcion": "Simulacros con un motor de calificación al estilo de Saber 11.",
+      "extra": "",
+      "tecnologias": [
+        "PHP",
+        "MySQL"
+      ],
+      "demo": "",
+      "codigo": "",
+      "pie": "",
+      "imagenes": [],
+      "secciones": [
+        {
+          "titulo": "Qué incluye",
+          "texto": "- Hoja de respuestas\n- Bloqueo de sesión\n- Ponderación por área\n- Acceso con varios roles"
+        }
+      ]
+    },
+    {
+      "slug": "sonocolemp",
+      "nombre": "SonoColemp",
+      "visible": true,
+      "destacado": false,
+      "ancho": true,
+      "color": "hondo",
+      "dibujo": "",
+      "resumen": "Los pódcasts de la I.E. Empresarial, en una plataforma que hicimos entre cuatro.",
+      "descripcion": "La plataforma de pódcasts de la I.E. Empresarial.",
+      "extra": "",
+      "tecnologias": [
+        "PHP",
+        "MySQL",
+        "Python"
+      ],
+      "demo": "https://sonocolemp.infinityfreeapp.com/",
+      "codigo": "",
+      "pie": "",
+      "imagenes": [
+        {
+          "src": "images/sonocolemp.webp",
+          "alt": "Inicio de SonoColemp",
+          "w": 1265,
+          "h": 800
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "Quiénes la hicimos",
+          "texto": "La desarrollé con Karen Palacio, Jose Ribon e Isabela Díaz."
+        },
+        {
+          "titulo": "Lo que significó para mí",
+          "texto": "Fue mi primer proyecto realmente colaborativo: cuatro personas, cada una con su parte del producto."
+        }
+      ]
+    },
+    {
+      "slug": "banco-escolar",
+      "nombre": "Banco Escolar",
+      "visible": true,
+      "destacado": false,
+      "ancho": true,
+      "color": "dorado",
+      "dibujo": "billete",
+      "resumen": "Una banca de juego para enseñar economía y finanzas personales en el aula.",
+      "descripcion": "Una banca de juego para aprender economía y finanzas personales en el aula.",
+      "extra": "",
+      "tecnologias": [
+        "JavaScript",
+        "Firebase"
+      ],
+      "demo": "https://banco-escolar-david.netlify.app",
+      "codigo": "",
+      "pie": "",
+      "imagenes": [],
+      "secciones": [
+        {
+          "titulo": "La idea",
+          "texto": "Los estudiantes aprenden finanzas mientras juegan. Une dos cosas que me importan: programar y enseñar."
+        }
+      ]
+    },
+    {
+      "slug": "bienestar-estudiantil",
+      "nombre": "Bienestar estudiantil",
+      "visible": true,
+      "destacado": false,
+      "ancho": false,
+      "color": "crema",
+      "dibujo": "capas",
+      "resumen": "Mi primer intento de llevar el bienestar emocional al software. De aquí salió Serena.",
+      "descripcion": "Mi primer acercamiento al bienestar emocional en el colegio.",
+      "extra": "",
+      "tecnologias": [
+        "Java",
+        "Spring Boot",
+        "Firebase"
+      ],
+      "demo": "",
+      "codigo": "https://github.com/dasanmos/plataforma-bienestar-estudiantil",
+      "pie": "",
+      "imagenes": [],
+      "secciones": [
+        {
+          "titulo": "Por qué importa",
+          "texto": "Fue la primera vez que traté el bienestar emocional como un problema de software. Después evolucionó en [Serena](proyectos/serena.html)."
+        },
+        {
+          "titulo": "Lo que aprendí",
+          "texto": "Arquitectura por capas en el backend."
+        }
+      ]
+    }
+  ],
+  "clases": [
+    {
+      "id": "tales",
+      "materia": "Geometría",
+      "titulo": "Un ángulo que no cambia",
+      "idea": "Une los extremos de un diámetro con cualquier otro punto del círculo. El ángulo en ese punto siempre mide 90°. Es uno de los teoremas de Tales.",
+      "pregunta": "¿Por qué pasa siempre?",
+      "respuesta": "Traza el radio desde el centro hasta el punto. Quedan dos triángulos isósceles, porque todos los radios miden lo mismo. Sus ángulos iguales suman dos veces el ángulo del punto, y los tres ángulos del triángulo suman 180°. Por eso el ángulo del punto es la mitad: 90°."
+    },
+    {
+      "id": "recta",
+      "materia": "Matemáticas",
+      "titulo": "Qué hacen la m y la b en una recta",
+      "idea": "En y = mx + b, la b dice en qué altura la recta cruza el eje vertical. La m dice cuánto sube o baja y cada vez que x avanza 1.",
+      "pregunta": "Si dos rectas tienen la misma m y distinta b, ¿se cruzan?",
+      "respuesta": "No. Suben al mismo ritmo desde alturas distintas, así que la distancia vertical entre ellas nunca cambia: son paralelas."
+    },
+    {
+      "id": "interes",
+      "materia": "Economía y Política",
+      "titulo": "Por qué el interés compuesto acelera",
+      "idea": "Con interés simple ganas siempre sobre el dinero inicial. Con interés compuesto, los intereses del primer año también ganan intereses el segundo, y así sigue.",
+      "pregunta": "Con una deuda, ¿a quién le conviene el interés compuesto?",
+      "respuesta": "A quien prestó. La misma curva que hace crecer un ahorro hace crecer una deuda que no se paga. Este ejemplo no incluye inflación, impuestos ni comisiones."
+    },
+    {
+      "id": "binario",
+      "materia": "Tecnología e Informática",
+      "titulo": "Contar con ceros y unos",
+      "idea": "Un computador guarda números con interruptores apagados (0) o encendidos (1). Cada posición vale el doble de la que tiene a su derecha, y el número es la suma de las encendidas.",
+      "pregunta": "¿Cuál es el número más grande con 8 bits?",
+      "respuesta": "El 255: 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1. Contando el 0, son 256 valores distintos."
+    }
+  ],
+  "quiz": [
+    {
+      "pregunta": "Un triángulo tiene un diámetro como lado y su tercer punto está en el círculo. Uno de sus ángulos mide 35°. ¿Cuánto miden los otros dos?",
+      "opciones": [
+        "90° y 55°",
+        "90° y 65°",
+        "72,5° cada uno"
+      ],
+      "correcta": 0,
+      "explicacion": "El ángulo sobre el círculo mide 90°. Los tres suman 180°, así que falta 180 − 90 − 35 = 55°."
+    },
+    {
+      "pregunta": "¿En qué punto cruza el eje vertical la recta y = 2x − 3?",
+      "opciones": [
+        "En 2",
+        "En 3",
+        "En −3"
+      ],
+      "correcta": 2,
+      "explicacion": "El corte con el eje vertical es la b, y aquí b = −3."
+    },
+    {
+      "pregunta": "¿Cuál recta es paralela a y = 4x + 1?",
+      "opciones": [
+        "y = −4x + 1",
+        "y = 4x − 7",
+        "y = x + 4"
+      ],
+      "correcta": 1,
+      "explicacion": "Las paralelas tienen la misma pendiente y distinto corte: las dos tienen m = 4."
+    },
+    {
+      "pregunta": "Ahorras $1.000.000 al 10 % anual con interés compuesto. ¿Cuánto tienes en dos años?",
+      "opciones": [
+        "$1.200.000",
+        "$1.210.000",
+        "$1.100.000"
+      ],
+      "correcta": 1,
+      "explicacion": "El primer año llegas a $1.100.000. El segundo ganas el 10 % de esa suma: $110.000 más."
+    },
+    {
+      "pregunta": "¿Qué número es 1010 en binario?",
+      "opciones": [
+        "10",
+        "5",
+        "12"
+      ],
+      "correcta": 0,
+      "explicacion": "Están encendidos el 8 y el 2: 8 + 2 = 10."
+    }
+  ],
+  "guias": [],
+  "notas": [],
+  "testimonios": [],
+  "sobre": {
+    "titulo": "Quiero estar en el aula y también detrás del código",
+    "frase": "En 3 a 5 años me veo como un gran educador y, al mismo tiempo, como ingeniero de sistemas.",
+    "texto": "Me gradué en 2026 como Normalista Superior, Bachiller Técnico en Programación de Software y Técnico en Desarrollo de Software del SENA. Ya he dado clases con actividades propias cuando faltaba un profesor, y participo como líder en mi comunidad.\n\nBusco trabajo como docente, o en tecnología educativa y desarrollo de software: en colegios, empresas de educación o empresas de tecnología, de forma remota, híbrida o presencial.",
+    "datos": [
+      {
+        "titulo": "Ahora",
+        "detalle": "Terminando Serena y buscando colegios piloto"
+      },
+      {
+        "titulo": "En 2027",
+        "detalle": "Ingeniería de Sistemas en la Universidad EAFIT"
+      },
+      {
+        "titulo": "Enseño",
+        "detalle": "Matemáticas, Geometría, Economía y Política, Tecnología e Informática"
+      },
+      {
+        "titulo": "Idiomas",
+        "detalle": "Español nativo, inglés en formación"
+      },
+      {
+        "titulo": "Fuera de clase",
+        "detalle": "Natación, lectura y ajedrez"
+      }
+    ]
+  },
+  "trayectoria": {
+    "titulo": "De un juego en Python a una plataforma para un colegio",
+    "pasos": [
+      {
+        "titulo": "Primer juego en Python",
+        "detalle": "Empecé a aprender por mi cuenta."
+      },
+      {
+        "titulo": "Horario INEM",
+        "detalle": "Mi primera plataforma con usuarios reales."
+      },
+      {
+        "titulo": "Banco Escolar",
+        "detalle": "Un juego para enseñar finanzas."
+      },
+      {
+        "titulo": "Bienestar estudiantil",
+        "detalle": "El primer paso hacia el bienestar emocional."
+      },
+      {
+        "titulo": "SonoColemp",
+        "detalle": "Aprendí a construir en equipo."
+      },
+      {
+        "titulo": "Citaciones ICFES",
+        "detalle": "Automatización para 138 compañeros."
+      },
+      {
+        "titulo": "Serena",
+        "detalle": "Una plataforma para todo un colegio, con 11 roles."
+      }
+    ]
+  },
+  "formacion": [
+    {
+      "titulo": "Ingeniería de Sistemas",
+      "detalle": "Universidad EAFIT, inicio en 2027"
+    },
+    {
+      "titulo": "Técnico en Desarrollo de Software",
+      "detalle": "SENA, 2026"
+    },
+    {
+      "titulo": "Bachiller Técnico en Programación de Software",
+      "detalle": "I.E. INEM José Félix de Restrepo, articulado con el SENA, 2026. Saber 11: 308 puntos"
+    },
+    {
+      "titulo": "Normalista Superior",
+      "detalle": "Escuela Normal Superior de Medellín, 2026"
+    },
+    {
+      "titulo": "Cursos complementarios",
+      "detalle": "Ofimática, inglés, pedagogía y tecnología, SENA"
+    }
+  ],
+  "experiencia": [
+    {
+      "titulo": "Serena",
+      "detalle": "Desarrollador full stack y Product Owner, en un equipo de dos"
+    },
+    {
+      "titulo": "Institución CEMCO",
+      "detalle": "Desarrollador web freelance: páginas para el sistema de la institución"
+    },
+    {
+      "titulo": "Colegio Empresarial",
+      "detalle": "Reemplazos docentes, con actividades propias"
+    }
+  ],
+  "reconocimientos": [
+    {
+      "titulo": "Capacidad excepcional",
+      "detalle": "Registro como estudiante en el SIMAT"
+    },
+    {
+      "titulo": "Matemáticas, ciencias exactas, tecnología y filosofía",
+      "detalle": "Desempeño destacado"
+    },
+    {
+      "titulo": "Olimpiadas de matemáticas y química",
+      "detalle": "Universidad de Antioquia"
+    },
+    {
+      "titulo": "Consejería y oratoria",
+      "detalle": ""
+    }
+  ],
+  "herramientas": {
+    "diario": "HTML, CSS, JavaScript, PHP, MySQL, Python, Firebase, Cloud Functions, Git y seguridad web: 2FA, roles y cifrado.",
+    "manejo": "Scrum, Playwright, Netlify, ofimática, hardware y sistemas.",
+    "aprendiendo": "Java con Spring Boot, y TypeScript con React."
+  },
+  "contacto": {
+    "titulo": "Hablemos",
+    "texto": "¿Trabajas en un colegio público, en una Secretaría de Educación o en un proyecto de tecnología educativa? Cuéntame qué necesitas."
+  }
+}

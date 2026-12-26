@@ -4,70 +4,58 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clases de un minuto, por David Santiago Mosquera</title>
-<meta name="description" content="Cuatro clases interactivas de geometría, matemáticas, economía y tecnología. Mueve algo, mira qué pasa y responde la pregunta.">
+<meta name="description" content="Clases interactivas de geometría, matemáticas, economía y tecnología. Mueve algo, mira qué pasa y responde la pregunta.">
 <link rel="canonical" href="https://dasanmos.github.io/recursos.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:url" content="https://dasanmos.github.io/recursos.html">
 <meta property="og:title" content="Clases de un minuto, por David Santiago Mosquera">
-<meta property="og:description" content="Cuatro clases interactivas de geometría, matemáticas, economía y tecnología. Mueve algo, mira qué pasa y responde la pregunta.">
+<meta property="og:description" content="Clases interactivas de geometría, matemáticas, economía y tecnología. Mueve algo, mira qué pasa y responde la pregunta.">
 <meta property="og:image" content="https://dasanmos.github.io/images/compartir.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#12305f">
+<meta name="theme-color" content="#0b3f31">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=3">
+<style>:root{--verde:#0b3f31;--medio:#14624c;--dorado:#c9a24b;--crema:#f8f3e4}</style>
+<script src="js/tema.js?v=3"></script>
 </head>
-<body>
+<body data-raiz="">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="barra oscuro">
   <div class="wrap">
-    <a class="marca" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#1c5fc9"/><path d="M2 16 9 3.9 30 16Z" fill="#a9e6da"/></svg>DASANMOS</a>
-    <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <a class="marca" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--dorado,#c9a24b)"/><path d="M2 16 9 3.9 30 16Z" fill="var(--crema,#f8f3e4)"/></svg>DASANMOS</a>
+    <div class="derecha">
     <nav id="menu" aria-label="Principal">
       <a href="index.html#proyectos">Proyectos</a>
       <a href="recursos.html" aria-current="page">Clases</a>
       <a href="index.html#sobre-mi">Sobre mí</a>
+      <a href="hoja-de-vida.html">Hoja de vida</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>
+    <button class="icono" type="button" data-buscar aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+    <button class="icono" type="button" data-tema aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>
+    <button class="abrir" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    </div>
   </div>
 </header>
 <main id="contenido">
-<section class="oscuro"><div class="wrap" style="padding-block:clamp(2.5rem,6vw,5rem)">
-  <h1 style="font-size:clamp(2.4rem,5.5vw,4.5rem);font-weight:800;letter-spacing:-.035em">Clases de un minuto</h1>
-  <p class="intro">Una idea por clase. Mueve algo, mira qué pasa y responde la pregunta antes de abrir la respuesta.</p>
-</div></section>
-<section class="leccion" id="tales"><div class="wrap">
-  <div><p class="materia">Geometría</p><h2>Un ángulo que no cambia</h2><p class="idea">Une los extremos de un diámetro con cualquier otro punto del círculo. El ángulo en ese punto siempre mide 90°. Es uno de los teoremas de Tales.</p><details><summary>¿Por qué pasa siempre?</summary><p>Traza el radio desde el centro hasta el punto. Quedan dos triángulos isósceles, porque todos los radios miden lo mismo. Sus ángulos iguales suman dos veces el ángulo del punto, y los tres ángulos del triángulo suman 180°. Por eso el ángulo del punto es la mitad: 90°.</p></details></div>
-  <div class="mesa"><p class="dicho" id="suma" style="min-height:0"></p><svg viewBox="0 0 640 372" data-tales="suma">
-      <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f97ea"/><stop offset="1" stop-color="#1c5fc9"/></linearGradient><clipPath id="recorte"><circle cx="320" cy="320" r="270"/></clipPath></defs>
-      <path d="M50 320a270 270 0 0 1 540 0Z" fill="#fff" stroke="#0c1f3d" stroke-width="2"/>
-      <polygon class="tri" points="50 320 96 169 590 320" fill="#a9e6da" fill-opacity=".75" stroke="#0c1f3d" stroke-width="3" stroke-linejoin="round"/>
-      
-      <polyline class="marca90" fill="none" stroke="#0c1f3d" stroke-width="3"/>
-      <text class="rot" text-anchor="middle" font-size="26" font-weight="800" fill="#0c1f3d">90°</text>
-      <g class="punto" tabindex="0" role="slider" aria-label="Punto sobre el círculo" aria-valuemin="12" aria-valuemax="168" aria-valuenow="146"><circle r="40" fill="transparent"/><circle class="aro" r="15" fill="#a9e6da" stroke="#12305f" stroke-width="4"/></g>
-    </svg><p>Arrastra el punto, o usa las flechas del teclado.</p></div>
-</div></section><section class="leccion" id="recta"><div class="wrap">
-  <div><p class="materia">Matemáticas</p><h2>Qué hacen la m y la b en una recta</h2><p class="idea">En y = mx + b, la b dice en qué altura la recta cruza el eje vertical. La m dice cuánto sube o baja y cada vez que x avanza 1.</p><details><summary>Si dos rectas tienen la misma m y distinta b, ¿se cruzan?</summary><p>No. Suben al mismo ritmo desde alturas distintas, así que la distancia vertical entre ellas nunca cambia: son paralelas.</p></details></div>
-  <div class="mesa"><p class="dicho" id="recta-d" aria-live="polite" style="min-height:0"></p><svg viewBox="0 0 400 320" aria-hidden="true"><rect width="400" height="320" fill="#fff"/><g stroke="#c9d6e6"><path d="M8 0V320"/><path d="M40 0V320"/><path d="M72 0V320"/><path d="M104 0V320"/><path d="M136 0V320"/><path d="M168 0V320"/><path d="M200 0V320"/><path d="M232 0V320"/><path d="M264 0V320"/><path d="M296 0V320"/><path d="M328 0V320"/><path d="M360 0V320"/><path d="M392 0V320"/><path d="M0 10H400"/><path d="M0 35H400"/><path d="M0 60H400"/><path d="M0 85H400"/><path d="M0 110H400"/><path d="M0 135H400"/><path d="M0 160H400"/><path d="M0 185H400"/><path d="M0 210H400"/><path d="M0 235H400"/><path d="M0 260H400"/><path d="M0 285H400"/><path d="M0 310H400"/></g><path d="M0 160H400M200 0V320" stroke="#0c1f3d" stroke-width="2"/><polyline id="escalon" fill="#a9e6da" fill-opacity=".8" stroke="#0c1f3d" stroke-width="2"/><line id="linea" stroke="#1c5fc9" stroke-width="4"/><circle id="corte" r="7" fill="#12305f"/></svg><div class="mandos"><label for="m">Pendiente, m<output id="m-v" for="m"></output><input type="range" id="m" min="-3" max="3" step="0.5" value="1.5"></label><label for="b">Corte, b<output id="b-v" for="b"></output><input type="range" id="b" min="-4" max="4" step="1" value="-1"></label></div></div>
-</div></section><section class="leccion" id="interes"><div class="wrap">
-  <div><p class="materia">Economía y Política</p><h2>Por qué el interés compuesto acelera</h2><p class="idea">Con interés simple ganas siempre sobre el dinero inicial. Con interés compuesto, los intereses del primer año también ganan intereses el segundo, y así sigue.</p><details><summary>Con una deuda, ¿a quién le conviene el interés compuesto?</summary><p>A quien prestó. La misma curva que hace crecer un ahorro hace crecer una deuda que no se paga. Este ejemplo no incluye inflación, impuestos ni comisiones.</p></details></div>
-  <div class="mesa"><p class="dicho" id="interes-d" aria-live="polite"></p><svg viewBox="0 0 400 300" preserveAspectRatio="none" style="height:260px" aria-hidden="true"><rect width="400" height="300" fill="#fff"/><path id="area" fill="#1c5fc9"/><path id="simple" fill="none" stroke="#a9e6da" stroke-width="4" vector-effect="non-scaling-stroke"/></svg><p style="margin-top:.6rem">Azul: compuesto. Línea menta: simple.</p><div class="mandos"><label for="tasa">Tasa<output id="tasa-v" for="tasa"></output><input type="range" id="tasa" min="1" max="20" value="8"></label><label for="anos">Tiempo<output id="anos-v" for="anos"></output><input type="range" id="anos" min="1" max="40" value="25"></label></div></div>
-</div></section><section class="leccion" id="binario"><div class="wrap">
-  <div><p class="materia">Tecnología e Informática</p><h2>Contar con ceros y unos</h2><p class="idea">Un computador guarda números con interruptores apagados (0) o encendidos (1). Cada posición vale el doble de la que tiene a su derecha, y el número es la suma de las encendidas.</p><details><summary>¿Cuál es el número más grande con 8 bits?</summary><p>El 255: 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1. Contando el 0, son 256 valores distintos.</p></details></div>
-  <div class="mesa"><p class="dicho" id="bits-d" aria-live="polite"></p><div class="bits" id="bits"></div><p style="margin-top:1rem">Toca cada bit para encenderlo o apagarlo.</p></div>
-</div></section><section class="banda"><div class="wrap"><h2>Guías para descargar</h2><div id="guias"><p class="intro">Todavía no hay guías publicadas. <a href="index.html#contacto">Dime qué tema quieres</a> y empiezo por ese.</p></div></div></section>
+<section class="oscuro cabeza"><div class="wrap"><h1>Clases de un minuto</h1><p class="intro">Una idea por clase. Mueve algo, mira qué pasa y responde la pregunta antes de abrir la respuesta.</p></div></section>
+<section class="leccion" id="tales"><div class="wrap"><div><p class="materia">Geometría</p><h2>Un ángulo que no cambia</h2><p class="idea">Une los extremos de un diámetro con cualquier otro punto del círculo. El ángulo en ese punto siempre mide 90°. Es uno de los teoremas de Tales.</p><details><summary>¿Por qué pasa siempre?</summary><p>Traza el radio desde el centro hasta el punto. Quedan dos triángulos isósceles, porque todos los radios miden lo mismo. Sus ángulos iguales suman dos veces el ángulo del punto, y los tres ángulos del triángulo suman 180°. Por eso el ángulo del punto es la mitad: 90°.</p></details></div><div class="mesa"><p class="dicho corto" id="suma"></p><svg viewBox="0 0 640 372" data-tales="suma"><path d="M50 320a270 270 0 0 1 540 0Z" fill="var(--papel)" stroke="var(--tinta)" stroke-width="2"/><polygon class="tri" points="50 320 96 169 590 320" fill="var(--dorado)" fill-opacity=".5" stroke="var(--tinta)" stroke-width="3" stroke-linejoin="round"/><polyline class="marca90" fill="none" stroke="var(--tinta)" stroke-width="3"/><text class="rot" text-anchor="middle" font-size="26" font-weight="800" fill="var(--tinta)">90°</text><g class="punto" tabindex="0" role="slider" aria-label="Punto sobre el círculo" aria-valuemin="12" aria-valuemax="168" aria-valuenow="146"><circle r="40" fill="transparent"/><circle class="aro" r="15" fill="var(--crema)" stroke="var(--verde)" stroke-width="4"/></g></svg><p>Arrastra el punto, o usa las flechas del teclado.</p></div></div></section>
+<section class="leccion" id="recta"><div class="wrap"><div><p class="materia">Matemáticas</p><h2>Qué hacen la m y la b en una recta</h2><p class="idea">En y = mx + b, la b dice en qué altura la recta cruza el eje vertical. La m dice cuánto sube o baja y cada vez que x avanza 1.</p><details><summary>Si dos rectas tienen la misma m y distinta b, ¿se cruzan?</summary><p>No. Suben al mismo ritmo desde alturas distintas, así que la distancia vertical entre ellas nunca cambia: son paralelas.</p></details></div><div class="mesa"><p class="dicho corto" id="recta-d" aria-live="polite"></p><svg viewBox="0 0 400 320" aria-hidden="true"><rect width="400" height="320" fill="var(--papel)"/><g stroke="var(--linea)"><path d="M8 0V320M0 10H400"/><path d="M40 0V320M0 35H400"/><path d="M72 0V320M0 60H400"/><path d="M104 0V320M0 85H400"/><path d="M136 0V320M0 110H400"/><path d="M168 0V320M0 135H400"/><path d="M200 0V320M0 160H400"/><path d="M232 0V320M0 185H400"/><path d="M264 0V320M0 210H400"/><path d="M296 0V320M0 235H400"/><path d="M328 0V320M0 260H400"/><path d="M360 0V320M0 285H400"/><path d="M392 0V320M0 310H400"/></g><path d="M0 160H400M200 0V320" stroke="var(--tinta)" stroke-width="2"/><polyline id="escalon" fill="var(--dorado)" fill-opacity=".6" stroke="var(--tinta)" stroke-width="2"/><line id="linea" stroke="var(--accion)" stroke-width="4"/><circle id="corte" r="7" fill="var(--tinta)"/></svg><div class="mandos"><label for="m">Pendiente, m<output id="m-v" for="m"></output><input type="range" id="m" min="-3" max="3" step="0.5" value="1.5"></label><label for="b">Corte, b<output id="b-v" for="b"></output><input type="range" id="b" min="-4" max="4" step="1" value="-1"></label></div></div></div></section>
+<section class="leccion" id="interes"><div class="wrap"><div><p class="materia">Economía y Política</p><h2>Por qué el interés compuesto acelera</h2><p class="idea">Con interés simple ganas siempre sobre el dinero inicial. Con interés compuesto, los intereses del primer año también ganan intereses el segundo, y así sigue.</p><details><summary>Con una deuda, ¿a quién le conviene el interés compuesto?</summary><p>A quien prestó. La misma curva que hace crecer un ahorro hace crecer una deuda que no se paga. Este ejemplo no incluye inflación, impuestos ni comisiones.</p></details></div><div class="mesa"><p class="dicho" id="interes-d" aria-live="polite"></p><svg viewBox="0 0 400 300" preserveAspectRatio="none" class="curva" aria-hidden="true"><rect width="400" height="300" fill="var(--papel)"/><path id="area" fill="var(--medio)"/><path id="simple" fill="none" stroke="var(--dorado)" stroke-width="4" vector-effect="non-scaling-stroke"/></svg><p>Verde: compuesto. Línea dorada: simple.</p><div class="mandos"><label for="tasa">Tasa<output id="tasa-v" for="tasa"></output><input type="range" id="tasa" min="1" max="20" value="8"></label><label for="anos">Tiempo<output id="anos-v" for="anos"></output><input type="range" id="anos" min="1" max="40" value="25"></label></div></div></div></section>
+<section class="leccion" id="binario"><div class="wrap"><div><p class="materia">Tecnología e Informática</p><h2>Contar con ceros y unos</h2><p class="idea">Un computador guarda números con interruptores apagados (0) o encendidos (1). Cada posición vale el doble de la que tiene a su derecha, y el número es la suma de las encendidas.</p><details><summary>¿Cuál es el número más grande con 8 bits?</summary><p>El 255: 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1. Contando el 0, son 256 valores distintos.</p></details></div><div class="mesa"><p class="dicho" id="bits-d" aria-live="polite"></p><div class="bits" id="bits"></div><p>Toca cada bit para encenderlo o apagarlo.</p></div></div></section>
+<section class="banda oscuro" id="reto"><div class="wrap"><h2>Ponte a prueba</h2><p class="intro" id="reto-avance">Elige una respuesta en cada pregunta.</p><div class="reto"><div class="pregunta" data-ok="0"><h3>Un triángulo tiene un diámetro como lado y su tercer punto está en el círculo. Uno de sus ángulos mide 35°. ¿Cuánto miden los otros dos?</h3><div class="opciones"><button type="button">90° y 55°</button><button type="button">90° y 65°</button><button type="button">72,5° cada uno</button></div><p class="porque" hidden>El ángulo sobre el círculo mide 90°. Los tres suman 180°, así que falta 180 − 90 − 35 = 55°.</p></div><div class="pregunta" data-ok="2"><h3>¿En qué punto cruza el eje vertical la recta y = 2x − 3?</h3><div class="opciones"><button type="button">En 2</button><button type="button">En 3</button><button type="button">En −3</button></div><p class="porque" hidden>El corte con el eje vertical es la b, y aquí b = −3.</p></div><div class="pregunta" data-ok="1"><h3>¿Cuál recta es paralela a y = 4x + 1?</h3><div class="opciones"><button type="button">y = −4x + 1</button><button type="button">y = 4x − 7</button><button type="button">y = x + 4</button></div><p class="porque" hidden>Las paralelas tienen la misma pendiente y distinto corte: las dos tienen m = 4.</p></div><div class="pregunta" data-ok="1"><h3>Ahorras $1.000.000 al 10 % anual con interés compuesto. ¿Cuánto tienes en dos años?</h3><div class="opciones"><button type="button">$1.200.000</button><button type="button">$1.210.000</button><button type="button">$1.100.000</button></div><p class="porque" hidden>El primer año llegas a $1.100.000. El segundo ganas el 10 % de esa suma: $110.000 más.</p></div><div class="pregunta" data-ok="0"><h3>¿Qué número es 1010 en binario?</h3><div class="opciones"><button type="button">10</button><button type="button">5</button><button type="button">12</button></div><p class="porque" hidden>Están encendidos el 8 y el 2: 8 + 2 = 10.</p></div></div><div class="botones"><button class="btn claro" type="button" id="reto-sigue" hidden>Siguiente pregunta</button></div></div></section>
+<section class="banda" id="guias"><div class="wrap"><h2>Guías para descargar</h2><p class="intro">Todavía no hay guías publicadas. <a href="index.html#contacto">Dime qué tema quieres</a> y empiezo por ese.</p></div></section>
 </main>
 <footer class="final">
   <div class="wrap">
     <p>Educar es transformar vidas, y hay que vivir auténticamente.</p>
-    <p>© <span class="anio">2026</span> David Santiago Mosquera, Medellín</p>
+    <p>© <span class="anio">2026</span> David Santiago Mosquera, Medellín. <a href="admin/" rel="nofollow">Administrar</a></p>
   </div>
 </footer>
-<script src="js/main.js"></script>
-<script src="js/lecciones.js"></script>
-<script src="js/recursos-data.js"></script>
-<script src="js/recursos.js"></script>
+<dialog id="buscador" aria-label="Buscar en el sitio"><form method="dialog"><label for="q">Buscar</label><button class="cerrar">Cerrar</button></form><input type="search" id="q" autocomplete="off" placeholder="Un proyecto, una clase, una tecnología"><ul id="hallazgos" aria-live="polite"></ul></dialog>
+<script src="js/main.js?v=3"></script>
+<script src="js/lecciones.js?v=3"></script>
 </body>
 </html>
