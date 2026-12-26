@@ -17,7 +17,7 @@
     "crema": "#f8f3e4"
   },
   "aviso": {
-    "activo": true,
+    "activo": false,
     "texto": "Serena busca colegios piloto",
     "enlace": "proyectos/serena.html"
   },
