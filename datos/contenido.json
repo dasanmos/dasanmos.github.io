@@ -17,7 +17,7 @@
     "crema": "#f8f3e4"
   },
   "aviso": {
-    "activo": false,
+    "activo": true,
     "texto": "Serena busca colegios piloto",
     "enlace": "proyectos/serena.html"
   },
@@ -458,7 +458,7 @@
   "formacion": [
     {
       "titulo": "Ingeniería de Sistemas",
-      "detalle": "Universidad EAFIT, inicio en 2027"
+      "detalle": "Inicio en 2027"
     },
     {
       "titulo": "Técnico en Desarrollo de Software",
