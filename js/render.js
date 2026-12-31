@@ -5,7 +5,7 @@
   else raiz.Render = crear();
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
-  var VER = '?v=3'; // súbelo si cambias css o js, para que nadie vea archivos viejos
+  var VER = '?v=4'; // súbelo si cambias css o js, para que nadie vea archivos viejos
   var URL_SITIO = 'https://dasanmos.github.io/';
 
   function esc(s) {
@@ -143,6 +143,7 @@
       '<header class="barra oscuro">\n  <div class="wrap">\n    <a class="marca" href="' + (ini || '#contenido') + '">' + MARCA + esc(s.marca) + '</a>\n    <div class="derecha">\n    <nav id="menu" aria-label="Principal">\n' +
       '      <a href="' + ini + '#proyectos"' + act('p') + '>Proyectos</a>\n      <a href="' + p + 'recursos.html"' + act('r') + '>Clases</a>\n' +
       (notasVisibles(d).length ? '      <a href="' + p + 'notas.html"' + act('n') + '>Notas</a>\n' : '') +
+      (d.servicios ? '      <a href="' + ini + '#servicios">Servicios</a>\n' : '') +
       '      <a href="' + ini + '#sobre-mi">Sobre mí</a>\n      <a href="' + p + 'hoja-de-vida.html"' + act('h') + '>Hoja de vida</a>\n      <a href="' + ini + '#contacto">Contacto</a>\n    </nav>\n' +
       '    <button class="icono" type="button" data-buscar aria-label="Buscar en el sitio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>\n' +
       '    <button class="icono" type="button" data-tema aria-label="Cambiar entre modo claro y oscuro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg></button>\n' +
@@ -182,6 +183,8 @@
       (lista(d.quiz).length ? '<a href="recursos.html#reto"><b>Ponte a prueba</b><span>' + d.quiz.length + (d.quiz.length === 1 ? ' pregunta' : ' preguntas') + '</span></a>' : '') + '</div>\n  </div>\n</section>\n';
     var N = notasVisibles(d).slice(0, 3);
     if (N.length) h += '<section class="banda suave" id="notas"><div class="wrap"><h2>Notas</h2>' + tarjetasNotas(N, '') + '<div class="botones"><a class="btn linea" href="notas.html">Ver todas las notas</a></div></div></section>\n';
+    var S = d.servicios;
+    if (S && lista(S.lista).length) h += '<section class="banda suave" id="servicios"><div class="wrap"><h2>' + esc(S.titulo) + '</h2><p class="intro">' + esc(S.intro) + '</p>' + items(S.lista) + '<div class="botones"><a class="btn" href="#contacto">Cuéntame qué necesitas</a></div></div></section>\n';
     h += '<section class="banda" id="sobre-mi">\n  <div class="wrap sobre">\n    <div><h2>' + esc(d.sobre.titulo) + '</h2><p class="grande">' + esc(d.sobre.frase) + '</p><div class="n">' + texto(d.sobre.texto, '') + '</div></div>\n    <dl class="datos">' + lista(d.sobre.datos).map(function (x) { return '<div><dt>' + esc(x.titulo) + '</dt><dd>' + esc(x.detalle) + '</dd></div>'; }).join('') + '</dl>\n  </div>\n</section>\n';
     var pasos = lista(d.trayectoria.pasos);
     if (pasos.length) h += '<section class="banda suave" id="trayectoria">\n  <div class="wrap">\n    <h2>' + esc(d.trayectoria.titulo) + '</h2>\n    <ol class="escalera" style="--n:' + pasos.length + '">' + pasos.map(function (x, i) {

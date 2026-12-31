@@ -395,18 +395,40 @@
   "guias": [],
   "notas": [],
   "testimonios": [],
+  "servicios": {
+    "titulo": "En qué te puedo ayudar",
+    "intro": "Trabajo con colegios, negocios pequeños y familias. Cuéntame qué necesitas y te digo si puedo hacerlo, en cuánto tiempo y cuánto cuesta.",
+    "lista": [
+      {
+        "titulo": "Páginas web",
+        "detalle": "Para colegios y negocios: rápidas, claras en el celular y con un panel para que tú mismo cambies los textos."
+      },
+      {
+        "titulo": "Sistemas a la medida",
+        "detalle": "Inscripciones, notas, asistencia, clientes o cobros, en lugar de cuadernos y hojas sueltas."
+      },
+      {
+        "titulo": "Automatización",
+        "detalle": "Descargas, listas y reportes repetitivos que un programa puede hacer solo."
+      },
+      {
+        "titulo": "Refuerzo escolar",
+        "detalle": "Matemáticas, geometría, tecnología y primeros pasos en programación. Clases virtuales de lunes a jueves, tarde y noche."
+      }
+    ]
+  },
   "sobre": {
     "titulo": "Quiero estar en el aula y también detrás del código",
     "frase": "En 3 a 5 años me veo como un gran educador y, al mismo tiempo, como ingeniero de sistemas.",
-    "texto": "Me gradué en 2026 como Normalista Superior, Bachiller Técnico en Programación de Software y Técnico en Desarrollo de Software del SENA. Ya he dado clases con actividades propias cuando faltaba un profesor, y participo como líder en mi comunidad.\n\nBusco trabajo como docente, o en tecnología educativa y desarrollo de software: en colegios, empresas de educación o empresas de tecnología, de forma remota, híbrida o presencial.",
+    "texto": "Me gradué en 2026 como Técnico en Programación de Software del SENA y Bachiller Media Técnica del INEM José Félix de Restrepo, y estudio para Normalista Superior. Ya he dado clases con actividades propias cuando faltaba un profesor, y participo como líder en mi comunidad.\n\nBusco trabajo como docente, o en tecnología educativa y desarrollo de software: en colegios, empresas de educación o empresas de tecnología, de forma remota, híbrida o presencial.",
     "datos": [
       {
         "titulo": "Ahora",
         "detalle": "Terminando Serena y buscando colegios piloto"
       },
       {
-        "titulo": "En 2027",
-        "detalle": "Ingeniería de Sistemas en la Universidad EAFIT"
+        "titulo": "Estudio",
+        "detalle": "Normalista Superior, en la Escuela Normal Superior de Medellín"
       },
       {
         "titulo": "Enseño",
@@ -457,24 +479,20 @@
   },
   "formacion": [
     {
-      "titulo": "Ingeniería de Sistemas",
-      "detalle": "Inicio en 2027"
-    },
-    {
-      "titulo": "Técnico en Desarrollo de Software",
+      "titulo": "Técnico en Programación de Software",
       "detalle": "SENA, 2026"
     },
     {
-      "titulo": "Bachiller Técnico en Programación de Software",
-      "detalle": "I.E. INEM José Félix de Restrepo, articulado con el SENA, 2026. Saber 11: 308 puntos"
+      "titulo": "Bachiller Media Técnica, Informática/TIC",
+      "detalle": "I.E. INEM José Félix de Restrepo, 2026. Saber 11: 308 puntos"
     },
     {
-      "titulo": "Normalista Superior",
-      "detalle": "Escuela Normal Superior de Medellín, 2026"
+      "titulo": "Normalista Superior (en curso)",
+      "detalle": "Escuela Normal Superior de Medellín, desde 2025"
     },
     {
       "titulo": "Cursos complementarios",
-      "detalle": "Ofimática, inglés, pedagogía y tecnología, SENA"
+      "detalle": "Calidad en el desarrollo de software, ofimática e inglés (SENA); IA y Python (Platzi)"
     }
   ],
   "experiencia": [
@@ -484,7 +502,7 @@
     },
     {
       "titulo": "Institución CEMCO",
-      "detalle": "Desarrollador web freelance: páginas para el sistema de la institución"
+      "detalle": "Desarrollador web freelance, junio a diciembre de 2025: páginas para el sistema de la institución"
     },
     {
       "titulo": "Colegio Empresarial",
@@ -492,6 +510,10 @@
     }
   ],
   "reconocimientos": [
+    {
+      "titulo": "Mejor estudiante de programación",
+      "detalle": "INEM José Félix de Restrepo, 2026"
+    },
     {
       "titulo": "Capacidad excepcional",
       "detalle": "Registro como estudiante en el SIMAT"
